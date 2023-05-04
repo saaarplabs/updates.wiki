@@ -1,4 +1,5 @@
-![saaarp-labs](https://imgur.com/pbtv9QS)
+![](https://imgur.com/pbtv9QS)
+
 Dear Valued Community,
 
 We are thrilled to announce a new alignment of our vision and a rebranding of our platform. SAAARP METAVERSE will now be known as SAAARP LABS.
